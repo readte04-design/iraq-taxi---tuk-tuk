@@ -1,0 +1,6 @@
+{
+  "name": "Iraq Taxi & Tuk-Tuk",
+  "description": "تطبيق حجز تكسي وتك تك في العراق مع حساب تسعيرة الكروة بالدينار العراقي، تتبع السائق المباشر، وخريطة تفاعلية لتحديد المواقع والخصومات.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
